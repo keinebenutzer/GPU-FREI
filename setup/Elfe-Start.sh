@@ -77,6 +77,7 @@ SEARCH_PID=$!
     --parallel 1 \
     --port "$LLAMA_PORT" \
     --temp 0.6 --top-p 0.99 --top-k 128 \
+    --reasoning-budget 128 \
     > /tmp/elfe-llama.log 2>&1 &
 LLAMA_PID=$!
 

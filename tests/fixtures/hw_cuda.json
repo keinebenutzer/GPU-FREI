@@ -1,0 +1,10 @@
+{
+  "nvidia": [
+    { "index": 0, "name": "NVIDIA GeForce GT 1030", "vram_gb": 2.0, "free_gb": null, "arch": "61" }
+  ],
+  "amd": [],
+  "drm_andere": [],
+  "ram_gb": 16.0,
+  "cpu": { "cores": 4, "model": "Intel(R) Core(TM) i3-9100 CPU @ 3.60GHz", "avx2": true },
+  "nvidia_smi_da": true
+}

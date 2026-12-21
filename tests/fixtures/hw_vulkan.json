@@ -1,0 +1,10 @@
+{
+  "nvidia": [],
+  "amd": [
+    { "index": 0, "name": "AMD Radeon Graphics", "vram_gb": 3.0, "gtt_gb": 8.0, "arch": "gfx1103", "uma": false }
+  ],
+  "drm_andere": [],
+  "ram_gb": 16.0,
+  "cpu": { "cores": 8, "model": "AMD Ryzen 7 5800X3D 8-Core Processor", "avx2": true },
+  "nvidia_smi_da": false
+}

@@ -1,0 +1,21 @@
+{
+  "nvidia": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "vram_gb": 6.0,
+      "free_gb": 5.2,
+      "arch": "86",
+      "driver": "550.54.14"
+    }
+  ],
+  "amd": [],
+  "drm_andere": [],
+  "ram_gb": 16.0,
+  "cpu": {
+    "cores": 8,
+    "model": "Intel(R) Core(TM) i7-11800H CPU @ 2.30GHz",
+    "avx2": true
+  },
+  "nvidia_smi_da": true
+}

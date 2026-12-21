@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Bienenelfe-STARTER
+Comment=Bienenelfe-Stack starten oder beenden (Engine, Suche und Web-Agent; der Browser öffnet sich nach dem Start)
+Exec=__ELFE_START_PFAD__
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;

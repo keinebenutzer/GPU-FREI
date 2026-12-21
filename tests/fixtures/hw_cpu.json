@@ -1,0 +1,12 @@
+{
+  "nvidia": [],
+  "amd": [],
+  "drm_andere": [],
+  "ram_gb": 16.0,
+  "cpu": {
+    "cores": 4,
+    "model": "Intel(R) Core(TM) i5-7500 CPU @ 3.40GHz",
+    "avx2": true
+  },
+  "nvidia_smi_da": false
+}

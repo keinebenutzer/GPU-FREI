@@ -49,3 +49,15 @@
 ## Hinweis
 Die 15 t/s sind das **Modell-Tempo auf CPU** — der eigentliche Engpass auf schwacher Hardware.
 Der Harness (PicoClaw/agent-web) beschleunigt die Inferenz nicht; Speed kommt vom Engine/Modell.
+## Reasoning-Budget 128 (gemessen, Dell-Testrechner)
+- Ohne Budget: Denk-Vorspann unbounded — erste Chat-Antwort teils ueber Minuten unsichtbar.
+- Mit `--reasoning-budget 128` (llama.cpp-Flag, vom Setup gesetzt): einfache Chat-Antworten
+  ueber Port 80 in **11–13 s** (i5-6500T CPU, IQ3_XXS).
+
+## Zweitmaschine Fujitsu n720 (Selbstinstallation, 21.12.2026)
+- Hardware: i3-3217U (kein AVX2), 7,6 GB RAM, Kepler GT 720M (treiberlos, korrekt als
+  unbrauchbar erkannt — CPU-Spur, ctx 4096).
+- Installation direkt aus diesem Repo per curl-Bootstrap-Einzeiler: **erfolgreich**.
+  Sehr langsam, aber es funktioniert — genau der Zweck der Klasse.
+- Kaltstart-Hinweis: nach dem ersten Knopfdruck kann der Web-Agent auf schwacher CPU
+  ~1 Minute brauchen; bis dahin zeigt Port 80 503. Engine und Suche sind vorher bereit.

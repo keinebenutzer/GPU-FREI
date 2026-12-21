@@ -65,8 +65,16 @@ Nach dem Setup: Doppelklick auf **Bienenelfe-STARTER** auf dem Desktop, dann im 
 Vollständiger Feldtest auf einem **Dell OptiPlex 5070 Micro** (i5-6500T, 4 Kerne,
 15 GB RAM, Intel HD 530 ohne nutzbaren GPU-Pfad): Setup-Durchlauf, Engine lädt
 Bienenelfe-Mini IQ3_XXS, Suche liefert echte Treffer, Chat über Port 80 beantwortet
-Aufgaben korrekt, der Stop-Knopf hinterlässt keine Prozess-Waisen.
-Wiederholungsläufe inklusive (Port- und Modul-Konflikte behandelt).
+Aufgaben in 11–13 s (Denkbudget 128 Tokens), der Stop-Knopf hinterlässt keine
+Prozess-Waisen. Wiederholungsläufe inklusive (Port- und Modul-Konflikte behandelt).
+
+Zweitmaschine bestanden: **Fujitsu n720** (i3-3217U ohne AVX2, 7,6 GB RAM, Kepler
+GT 720M treiberlos) — direkt aus diesem Repo per Hand installiert, langsam aber
+funktional. Genau der Zweck der Klasse.
+
+> Kaltstart-Hinweis: Nach dem ersten Knopfdruck braucht der Web-Agent auf sehr
+> schwacher CPU bis zu ~1 Minute; bis dahin zeigt Port 80 kurz 503. Engine und
+> Suche sind vorher bereit.
 
 ## Modellwahl
 

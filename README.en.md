@@ -67,9 +67,17 @@ After setup: double-click **Bienenelfe-STARTER** on the desktop, then open
 
 Full field test on a **Dell OptiPlex 5070 Micro** (i5-6500T, 4 cores, 15 GB RAM,
 Intel HD 530 with no usable GPU path): complete setup run, engine loads
-Bienenelfe-Mini IQ3_XXS, search returns real hits, chat over port 80 answers
-correctly, and the stop button leaves no orphan processes. Repeat runs included
-(port and module conflicts handled).
+Bienenelfe-Mini IQ3_XXS, search returns real hits, chat over port 80 answers in
+11–13 s (thinking budget 128 tokens), and the stop button leaves no orphan
+processes. Repeat runs included (port and module conflicts handled).
+
+Second machine passed: **Fujitsu n720** (i3-3217U without AVX2, 7.6 GB RAM,
+driverless Kepler GT 720M) — installed by hand straight from this repository;
+slow but functional. Exactly what this class is for.
+
+> Cold-start note: after the first button press the web agent may need up to
+> ~1 minute on very weak CPUs; until then port 80 briefly returns 503. The
+> engine and search are ready sooner.
 
 ## Model choice
 

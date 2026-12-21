@@ -48,17 +48,16 @@ The wizard asks before changing anything; `--yes` accepts the recommendations.
 
 ## Installation
 
-Bare Mint has no git, so the entry point is a one-liner (adjust the URL to this
-repository):
+Bare Mint has no git, so the entry point is a one-liner:
 
 ```bash
-curl -fsSL <RAW-URL>/bootstrap.sh | bash -s -- <REPO-URL>
+curl -fsSL https://raw.githubusercontent.com/keinebenutzer/GPU-FREI/main/bootstrap.sh | bash -s -- https://github.com/keinebenutzer/GPU-FREI.git
 ```
 
 With git:
 
 ```bash
-git clone <REPO-URL> && cd gpu_frei && ./setup.sh
+git clone https://github.com/keinebenutzer/GPU-FREI.git && cd GPU-FREI && ./setup.sh
 ```
 
 After setup: double-click **Bienenelfe-STARTER** on the desktop, then open

@@ -3,7 +3,7 @@
 #
 # Auf einem frisch installierten Mint ist git nicht vorinstalliert; der eine
 # Startbefehl ist deshalb ein curl-Abruf dieses Skripts vom Repo-Rohling (im
-# README als Platzhalter <ROH-URL> notiert). Das Skript:
+# README notiert). Das Skript:
 #   1. prüft curl (auf Mint/Ubuntu vorhanden)
 #   2. installiert fehlendes git via sudo apt-get install -y git
 #   3. klont die als Argument übergebene Repo-URL (Ziel: Ordnername aus der URL)
@@ -19,7 +19,7 @@ REPO_URL="${1:-}"
 if [[ -z "$REPO_URL" ]]; then
   echo "FEHLER: Repo-URL fehlt." >&2
   echo "Benutzung: bash bootstrap.sh <repo-url>" >&2
-  echo "(Die Repo-URL steht im README als Platzhalter <ROH-URL>.)" >&2
+  echo "(Die Repo-URL steht im README.)" >&2
   exit 2
 fi
 shift

@@ -45,17 +45,16 @@ Der Wizard stellt Fragen, bevor er etwas ändert; `--yes` übernimmt die Empfehl
 
 ## Installation
 
-Auf nacktem Mint fehlt git — der Einstieg ist deshalb ein Einzeiler (URL an die Adresse
-dieses Repos anpassen):
+Auf nacktem Mint fehlt git — der Einstieg ist deshalb ein Einzeiler:
 
 ```bash
-curl -fsSL <ROH-URL>/bootstrap.sh | bash -s -- <REPO-URL>
+curl -fsSL https://raw.githubusercontent.com/keinebenutzer/GPU-FREI/main/bootstrap.sh | bash -s -- https://github.com/keinebenutzer/GPU-FREI.git
 ```
 
 Mit git:
 
 ```bash
-git clone <REPO-URL> && cd gpu_frei && ./setup.sh
+git clone https://github.com/keinebenutzer/GPU-FREI.git && cd GPU-FREI && ./setup.sh
 ```
 
 Nach dem Setup: Doppelklick auf **Bienenelfe-STARTER** auf dem Desktop, dann im Browser

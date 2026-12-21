@@ -86,5 +86,5 @@ python3 -m pytest tests/        # 55 cases: hwcheck + route
 
 ## License
 
-TBD. Third-party parts: Bienenelfe-Mini (Aleph-Alpha), llama.cpp,
-metasearch-rust, lighttpd — under their respective licenses.
+MIT (see [LICENSE](LICENSE)). Third-party parts: Bienenelfe-Mini (Aleph-Alpha),
+llama.cpp, metasearch-rust, lighttpd — under their respective licenses.

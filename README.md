@@ -83,5 +83,5 @@ python3 -m pytest tests/        # 55 Fälle: hwcheck + route
 
 ## Lizenz
 
-noch offen (wird nachgereicht). Fremde Bestandteile: Bienenelfe-Mini (Aleph-Alpha),
+MIT (siehe [LICENSE](LICENSE)). Fremde Bestandteile: Bienenelfe-Mini (Aleph-Alpha),
 llama.cpp, metasearch-rust, lighttpd — jeweils deren Lizenzen.
